@@ -4,79 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Feline Dev</title>
-<meta name="claude:search" content="Página de presentación de Feline Dev, que programa y hace apps para Google Play. Muestra una breve presentación y su correo de contacto. Diseño oscuro con ojos de gato que siguen el cursor. Tarjeta de presentación personal.">
-<meta name="description" content="Soy Feline Dev. Programo y hago apps para Google Play.">
-<meta name="theme-color" content="#0b2230">
+<meta name="description" content="Feline Dev hace aplicaciones para Android.">
 <meta property="og:title" content="Feline Dev">
-<meta property="og:description" content="Programo y hago apps para Google Play.">
+<meta property="og:description" content="Aplicaciones para Android.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2230'/%3E%3Cpath d='M2 16Q16 2 30 16Q16 30 2 16Z' fill='%23f5b83d'/%3E%3Crect x='14' y='8' width='4' height='16' rx='2' fill='%230b2230'/%3E%3C/svg%3E">
-<style>
-@font-face{font-family:"Bricolage";src:url(fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:"Instrument";src:url(fonts/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--noche:#0b2230;--fondo:#123243;--linea:#2b5264;--luna:#e8f1f0;--bruma:#a5c0c8;--ambar:#f5b83d;--cobre:#c9682b;color-scheme:dark}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--noche);color:var(--luna);font:400 1.125rem/1.6 Instrument,system-ui,sans-serif}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--ambar);outline-offset:4px;border-radius:4px}
-.ancho{width:min(100% - 2.5rem,70rem);margin-inline:auto}
-h1,h2,h3{font-family:Bricolage,system-ui,sans-serif;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
-
-.ojos{display:block;width:min(100%,48rem);margin:0;height:auto;overflow:visible}
-.pupila{transform-box:fill-box;transform-origin:center;animation:cursor 1.2s steps(1) 4}
-@keyframes cursor{50%{transform:scaleX(.3)}}
-main{min-height:100svh;display:grid;align-items:center}
-.hero{padding-block:2.5rem 3.5rem}
-h1{font-size:clamp(2.8rem,8vw,5.5rem);font-weight:700;margin-top:clamp(2rem,5vw,3rem)}
-.intro{color:var(--bruma);font-size:clamp(1.15rem,2.4vw,1.5rem);margin-top:1rem}
-.boton{display:inline-block;background:var(--ambar);color:var(--noche);font:600 1.0625rem Instrument,system-ui,sans-serif;text-decoration:none;padding:.85rem 1.4rem;border:0;border-radius:.4rem;cursor:pointer}
-.boton:hover{background:#ffcb61}
-
-h2{font-size:1.5rem;font-weight:600;margin-top:clamp(2.5rem,5vw,3.5rem)}
-.correo{display:inline-block;font:600 clamp(1.3rem,5vw,3.4rem)/1.2 Bricolage,system-ui,sans-serif;letter-spacing:-.025em;color:var(--ambar);text-decoration-thickness:2px;text-underline-offset:.18em;margin-block:.75rem 1.5rem;overflow-wrap:anywhere}
-.copiar{background:none;color:var(--luna);box-shadow:inset 0 0 0 1px #5c8595}
-.copiar:hover{background:var(--fondo)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pupila{animation:none}}
-</style>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main id="inicio">
-  <section class="ancho hero">
-    <svg class="ojos" viewBox="0 0 1000 270" aria-hidden="true">
-      <defs>
-        <radialGradient id="iris"><stop offset=".15" stop-color="#ffdc85"/><stop offset=".6" stop-color="#f5b83d"/><stop offset="1" stop-color="#c9682b"/></radialGradient>
-        <clipPath id="izq"><path d="M30 70Q250 -10 430 215Q190 290 30 70Z"/></clipPath>
-        <clipPath id="der"><path d="M970 70Q750 -10 570 215Q810 290 970 70Z"/></clipPath>
-      </defs>
-      <g clip-path="url(#izq)"><rect width="500" height="270" fill="#c9682b"/><g class="mirada"><circle cx="235" cy="130" r="165" fill="url(#iris)"/><rect class="pupila" x="222" y="52" width="26" height="156" rx="4" fill="#0b2230"/></g></g>
-      <g clip-path="url(#der)"><rect x="500" width="500" height="270" fill="#c9682b"/><g class="mirada"><circle cx="765" cy="130" r="165" fill="url(#iris)"/><rect class="pupila" x="752" y="52" width="26" height="156" rx="4" fill="#0b2230"/></g></g>
-    </svg>
-    <h1>Soy Feline Dev</h1>
-    <p class="intro">Programo y hago apps para Google Play.</p>
-    <h2>Contacto</h2>
-    <a class="correo" href="mailto:ryouken.exe@gmail.com">ryouken.exe@gmail.com</a>
-    <div><button class="boton copiar" type="button" aria-live="polite">Copiar correo</button></div>
-  </section>
-</main>
+<header><img src="icono.svg" alt=""><a href="./">Feline Dev</a></header>
+<main>
+<h1>Feline Dev</h1>
+<p>Programo y hago aplicaciones para Android.</p>
 
-<script>
-const miradas=[...document.querySelectorAll('.mirada')],svg=document.querySelector('.ojos');
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  addEventListener('pointermove',e=>{
-    const r=svg.getBoundingClientRect();
-    const lim=v=>Math.max(-1,Math.min(1,v));
-    const x=lim((e.clientX-r.left-r.width/2)/(innerWidth/2))*60;
-    const y=lim((e.clientY-r.top-r.height/2)/(innerHeight/2))*14;
-    miradas.forEach(m=>m.setAttribute('transform',`translate(${x} ${y})`));
-  },{passive:true});
-}
-const b=document.querySelector('.copiar');
-b.addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText('ryouken.exe@gmail.com');b.textContent='Correo copiado'}
-  catch{b.textContent='Selecciona el correo de arriba para copiarlo'}
-  setTimeout(()=>b.textContent='Copiar correo',2500);
-});
-</script>
+<h2>Aplicaciones</h2>
+<div class="app">
+<img src="paralelo/icono.png" alt="">
+<div>
+<h3>Paralelo</h3>
+<p>Noticias de los países que elijas. Cada una muestra su medio y enlaza al artículo original.</p>
+<p class="nota">Próximamente en Google Play. <a href="paralelo/privacidad/">Política de privacidad</a></p>
+</div>
+</div>
+
+<h2>Contacto</h2>
+<p>Para preguntas sobre las aplicaciones: <button class="correo" type="button" hidden>mostrar correo</button><noscript>ryouken.exe [arroba] gmail.com</noscript>.</p>
+</main>
+<footer>Feline Dev</footer>
+<script src="contacto.js"></script>
 </body>
 </html>

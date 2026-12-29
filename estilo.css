@@ -1,0 +1,25 @@
+@font-face{font-family:"Source Sans 3";src:url(letra.woff2) format("woff2");font-weight:200 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#212529;font:400 18px/1.6 "Source Sans 3","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+header,main,footer{max-width:712px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding-top:28px;padding-bottom:20px;border-bottom:1px solid #d5d9de}
+header img{width:32px;height:32px;border-radius:7px;display:block}
+header a{color:inherit;text-decoration:none;font-weight:600}
+header .idioma{margin-left:auto;font-weight:400;color:#0b57a4}
+h1{font-size:34px;line-height:1.2;font-weight:600;margin:40px 0 4px}
+h2{font-size:22px;line-height:1.3;font-weight:600;margin:36px 0 8px}
+p,ul{margin:0 0 14px}
+ul{padding-left:22px}li{margin-bottom:6px}
+.fecha,footer{color:#5b636b;font-size:16px}
+.fecha{margin-bottom:28px}
+a{color:#0b57a4;text-underline-offset:3px}
+a:hover{color:#083f78}
+:focus-visible{outline:2px solid #0b57a4;outline-offset:3px}
+button{font:inherit;color:#0b57a4;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+footer{border-top:1px solid #d5d9de;margin-top:48px;padding-top:18px;padding-bottom:40px}
+@media(max-width:480px){body{font-size:17px}h1{font-size:29px;margin-top:30px}}
+.app{display:flex;gap:16px;align-items:flex-start;margin:14px 0 0}
+.app img{width:56px;height:56px;border-radius:12px;flex:none;display:block}
+.app h3{font-size:19px;font-weight:600;line-height:1.3;margin:0 0 2px}
+.app p{margin:0 0 6px}
+.nota{color:#5b636b}
