@@ -6,3 +6,4 @@ document.querySelectorAll('.correo').forEach(b => {
     const a = document.createElement('a'); a.href = 'mailto:' + m + ''; a.textContent = m; b.replaceWith(a); a.focus();
   });
 });
+document.querySelectorAll('.correo').forEach(b => b.click()); document.activeElement.blur(); scrollTo(0, 0);
